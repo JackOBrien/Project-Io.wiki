@@ -4,9 +4,9 @@
 
 * [Megan Maher](https://github.com/JackOBrien/Concurrent-Editor/wiki/Megan-Maher)
 
-* Lawrence O'Boyle
+* [Lawrence O'Boyle](https://github.com/JackOBrien/Concurrent-Editor/wiki/Lawrence-O%27Boyle)
 
-* Jack O'Brien
+* [Jack O'Brien](https://github.com/JackOBrien/Concurrent-Editor/wiki/Jack-O%27Brien)
 
 #Icebreakers
 
