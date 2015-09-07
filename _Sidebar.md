@@ -10,10 +10,10 @@
 
 #Icebreakers
 
-* Mark Knapp
+* [Mark Knapp](https://github.com/JackOBrien/Concurrent-Editor/wiki/Mark%27s-Icebreaker)
 
-* Megan Maher
+* [Megan Maher](https://github.com/JackOBrien/Concurrent-Editor/wiki/Megan%27s-Icebreaker)
 
-* Lawrence O'Boyle
+* [Lawrence O'Boyle](https://github.com/JackOBrien/Concurrent-Editor/wiki/Lawrence%27s-Icebreaker)
 
-* Jack O'Brien
+* [Jack O'Brien](https://github.com/JackOBrien/Concurrent-Editor/wiki/Jack%27s-Icebreaker)
