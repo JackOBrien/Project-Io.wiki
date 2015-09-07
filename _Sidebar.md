@@ -4,7 +4,7 @@
 
 * [Megan Maher](https://github.com/JackOBrien/Concurrent-Editor/wiki/Megan%27s-Journal)
 
-* [Lawrence O'Boyle](https://github.com/JackOBrien/Concurrent-Editor/wiki/Lawrence-O%27Boyle)
+* [Lawrence O'Boyle](https://github.com/JackOBrien/Concurrent-Editor/wiki/Lawrence%27s-Journal)
 
 * [Jack O'Brien](https://github.com/JackOBrien/Concurrent-Editor/wiki/Jack%27s-Journal)
 
