@@ -6,7 +6,7 @@
 
 * [Lawrence O'Boyle](https://github.com/JackOBrien/Concurrent-Editor/wiki/Lawrence-O%27Boyle)
 
-* [Jack O'Brien](https://github.com/JackOBrien/Concurrent-Editor/wiki/Jack-O%27Brien)
+* [Jack O'Brien](https://github.com/JackOBrien/Concurrent-Editor/wiki/Jack%27s-Journal)
 
 #Icebreakers
 
