@@ -2,7 +2,7 @@
 
 * [Mark Knapp](https://github.com/JackOBrien/Concurrent-Editor/wiki/Mark%27s-Journal)
 
-* [Megan Maher](https://github.com/JackOBrien/Concurrent-Editor/wiki/Megan-Maher)
+* [Megan Maher](https://github.com/JackOBrien/Concurrent-Editor/wiki/Megan%27s-Journal)
 
 * [Lawrence O'Boyle](https://github.com/JackOBrien/Concurrent-Editor/wiki/Lawrence-O%27Boyle)
 
