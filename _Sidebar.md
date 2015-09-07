@@ -20,6 +20,6 @@
 
 #Documents
 
-* Prospectus
+* [Prospectus](https://github.com/JackOBrien/Concurrent-Editor/wiki/Prospectus)
 
-* Backlog
+* [Backlog](https://github.com/JackOBrien/Concurrent-Editor/wiki/Backlog)
