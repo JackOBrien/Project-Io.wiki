@@ -9,24 +9,23 @@ This project will not only allow us the opportunity to further our communication
 One of the largest challenges in this project is to allow simultaneous edits to the same files over a network. We will have to come up with a way to add and delete text from multiple locations in the same file. It will also have to safely handle conflicts that occur if a user has connection problems. Another challenging aspect of this project is working with the system and following the system settings, such as firewall, memory and disk management, faults, and program crashes. We will have to read up on what each system expects us to do and follow those guidelines as well as cross-platform guidelines.  
 ###ACM Code of Ethics  
 As software developers, we must adhere to the Software Engineering Code of Ethics and Professional Practice. The principles that we find especially relevant are as follows:  
- 1. 1.01. Accept full responsibility for their own work.
-..* As this is a group project, we will each need to contribute an equal amount of work, and be honest if we do not.  
 
-2. 3.01. Strive for high quality, acceptable cost and a reasonable schedule, ensuring significant tradeoffs are clear to and accepted by the employer and the client, and are available for consideration by the user and the public.
-* Since we do not have much experience managing time on a large project, we need to be flexible and realize what tradeoffs need to be made. 
- 
-3 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.  
-* Because of time restraints, we may not be able to perform “adequate” testing on our product.
+1. 1.01. Accept full responsibility for their own work.
+  * As this is a group project, we will each need to contribute an equal amount of work, and be honest if we do not.  
+1. 3.01. Strive for high quality, acceptable cost and a reasonable schedule, ensuring significant tradeoffs are clear to and accepted by the employer and the client, and are available for consideration by the user and the public.
+  * Since we do not have much experience managing time on a large project, we need to be flexible and realize what tradeoffs need to be made.  
+1. 3.08. Ensure that specifications for software on which they work have been well documented, satisfy the users’ requirements and have the appropriate approvals.
+  * To ensure proper time management, we will need to document and plan our work before starting development.
+1. 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.  
+  * Because of time restraints, we may not be able to perform “adequate” testing on our product.
+1. 6.05. Not promote their own interest at the expense of the profession, client or employer.
+  * We will all need to balance our time for school, work, personal events and this project.
+1. 6.08. Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
+  * We need to keep track and document all bugs, even if we do not or cannot get to it for which parts of the project we work on. 
+1. 7.01. Encourage colleagues to adhere to this Code.
+  * We will need to encourage our colleagues to adhere to this code.
+1. 7.08. In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
+  * We all have our own areas of expertise. We will need to consult with each other when we are outside of our own area. 
 
-3.08. Ensure that specifications for software on which they work have been well documented, satisfy the users’ requirements and have the appropriate approvals.
-* To ensure proper time management, we will need to document and plan our work before starting development.
-7.01. Encourage colleagues to adhere to this Code.
-We will need to encourage our colleagues to adhere to this code.
-7.08. In situations outside of their own areas of competence, call upon the opinions of other professionals who have competence in that area.
-We all have our own areas of expertise. We will need to consult with each other when we are outside of our own area.
-6.05. Not promote their own interest at the expense of the profession, client or employer.
-We will all need to balance our time for school, work, personal events and this project.
-6.08. Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
-We need to keep track and document all bugs, even if we do not or cannot get to it for which parts of the project we work on.
-Conclusion
-    Overall, this project will require a lot of good teamwork and determination. The technical innovations will allow us to further our technical knowledge and prove we have the ability to learn new things on our own. This project will allow all of us the opportunity to become software developers and help us in our transition from academic careers to a career in industry.
+###Conclusion  
+Overall, this project will require a lot of good teamwork and determination. The technical innovations will allow us to further our technical knowledge and prove we have the ability to learn new things on our own. This project will allow all of us the opportunity to become software developers and help us in our transition from academic careers to a career in industry.
