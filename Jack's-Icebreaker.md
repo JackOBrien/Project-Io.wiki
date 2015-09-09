@@ -14,7 +14,6 @@ I'm a big fan of PC gaming. Just build my first computer last spring. I haven't 
 The best way to contact my is either by Email or Google Hangouts. You can also text me, but I am much slower at responding to texts. I live at Campus View, so I can come to campus easily, and on short notice.   
 
 **School Email:** obrienjo@mail.gvsu.edu  
-**Gmail:** jackob.inbox@gmail.com (for Hangouts)  
-**Phone:** (616) 252-9955  
+**Gmail:** jackob.inbox@gmail.com (for Hangouts)   
 
 I look forward to working with you all.
