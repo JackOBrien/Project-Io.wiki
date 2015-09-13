@@ -24,4 +24,3 @@ I will respond best through email and phone, I rarely rarely get on Facebook, no
 
 **School Email:** oboylel@mail.gvsu.edu  
 **Gmail:** oboylelii@gmail.com  
-**Phone:** (906) 298-1775
