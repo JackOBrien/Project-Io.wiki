@@ -1,6 +1,3 @@
-# Jack's Journal
-***
-
 |Date   |Start    |Stop    |Time       | Description|
 |:------|:--------|:-------|:----------|:-----------|
 |9/5/15 | 2:45 pm | 3:30 pm|0.75 hours | Created Repository and notified team|
