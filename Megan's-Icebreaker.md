@@ -14,4 +14,3 @@ I'm always glued to my phone, so you can contact me through Facebook, text or em
 
 **Email:** maherm@mail.gvsu.edu  
 **Gmail:** megankellymaher@gmail.com  
-**Phone:** 815-661-0404
