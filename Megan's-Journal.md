@@ -1,6 +1,5 @@
-# Megan's Journal
-***
-
 |Date   |Start   |Stop    |Time    | Description|
 |:------|:-------|:-------|:-------|:-----------|
 |9/7/15 |9:45 am |12:30 pm|2.75 hours | Created Prospectus and Journals|
+|9/13/15 |11:00 am |12:00 pm|1 hour | Researched different ways to create Notepad++ plugins, as well as installed Clion|
+|9/14/15 |4:00 pm |6:00 pm|2 hours | Fixed an error that was received when compiling Clion and met with group to discuss which plugin we want to ultimately make.|
