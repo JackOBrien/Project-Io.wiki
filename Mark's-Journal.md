@@ -1,4 +1,6 @@
-| Date       | Start    | Stop     | Time    | Description                                                   |
-| ---------- | -------  | -------  | ------- | -------------------------------                               |
-| 09/07/2015 | 09:45 AM | 11:40 AM | 2 hours | Created Prospectus and Journals                               |
-| 09/14/2015 | 04:20 AM | 06:00 AM | 2 hours | Met with group to figure out what editor to make a plugin for |
+| Date       | Start    | Stop     | Time      | Description                                                     |
+| ---------- | -------  | -------  | -------   | -------------------------------                                 |
+| 09/07/2015 | 09:45 AM | 11:40 AM | 2 hours   | Created Prospectus and Journals                                 |
+| 09/14/2015 | 04:20 PM | 06:00 PM | 2 hours   | Met with group to figure out what editor to make a plugin for   |
+| 09/16/2015 | 07:30 AM | 09:00 AM | 1.5 hours | Installed Intellij and read/tested Intellij plugin documentation|
+| 09/16/2015 | 04:20 PM | 06:00 PM | 2 hours   | Met with group to work on the feasibility study                 |
