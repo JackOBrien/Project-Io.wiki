@@ -23,3 +23,5 @@
 * [Prospectus](https://github.com/JackOBrien/Concurrent-Editor/wiki/Prospectus)
 
 * [Backlog](https://github.com/JackOBrien/Concurrent-Editor/wiki/Backlog)
+
+* [Feasibility Study] (https://docs.google.com/a/mail.gvsu.edu/document/d/1pTHuFPANXLYUrnO_SF_XI5Hk8ONW_lcwhxSIUmilFRE/edit?usp=sharing)
