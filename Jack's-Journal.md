@@ -5,3 +5,6 @@
 |9/11/15|12:00 pm | 2:00 pm|2    hours | Set up C++ environment. Researched Notepad ++ development|
 |9/15/15| 4:00 pm | 8:00 pm|4    hours | Set up Ubuntu and Intellij. Worked on setting up Intellij plugin|
 |9/16/15| 4:00 pm | 6:00 pm|2    hours | Worked on feasibility study. Discussed time estimates for backlog.|
+|9/18/15| 4:00 pm | 6:00 pm|2    hours | Worked on completing feasibility study.|
+|9/19/15|12:00 pm | 2:30 pm|2.5  hours | Worked on java prototype for feasibility study.|
+|9/20/15| 3:30 pm | 6:30 pm|3    hours | Finished prototype. Simulates concurrent editing using a JTextArea.|
