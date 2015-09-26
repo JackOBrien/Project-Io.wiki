@@ -8,3 +8,4 @@
 |9/18/15| 4:00 pm | 6:00 pm|2    hours | Worked on completing feasibility study.|
 |9/19/15|12:00 pm | 2:30 pm|2.5  hours | Worked on java prototype for feasibility study.|
 |9/20/15| 3:30 pm | 6:30 pm|3    hours | Finished prototype. Simulates concurrent editing using a JTextArea.|
+|9/26/15|11:00 am |12:30 pm|1.5  hours | Began adapting prototype for use within IntelliJ|
