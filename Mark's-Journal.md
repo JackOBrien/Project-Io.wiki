@@ -7,3 +7,4 @@
 | 09/18/2015 | 07:30 AM | 08:00 AM | 0.5 hours | Read more about IntelliJ plugin development                     |
 | 09/18/2015 | 02:30 PM | 06:00 PM | 3.5 hours | Worked on burn down chart and met with group for feasibility study |
 | 09/20/2015 | 08:00 AM | 10:00 AM | 2 hours   | Figured out how to make an IntelliJ docking window              |
+| 09/27/2015 | 02:00 PM | 05:00 PM | 3 hours   | Tested threading, input listeners, modal windows, etc within plugin |
