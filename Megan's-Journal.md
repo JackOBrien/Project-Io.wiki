@@ -7,3 +7,4 @@
 |9/16/15 |4:00 pm |6:00 pm|2 hours | Had a group meeting and discussed the outline of the Feasibility Study.|
 |9/18/15 |4:00 pm |6:00 pm|2 hours | Had a group meeting and worked on completing the Feasibility Study.|
 |9/20/15 |10:00 am |12:00 pm|2 hours | Worked on creating a demo intelliJ plugin that I found on a demo website. This was just to see if I could get any programmed plugin to work.|
+|9/28/15 |4:00 pm |5:00 pm|1 hour | Had a group meeting to discuss where we need to be for the first sprint.|
