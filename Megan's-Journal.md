@@ -11,3 +11,4 @@
 |9/30/15 |1:00 pm |3:00 pm|2 hours | Met with Lawrence and created the networking branch. We set up the project on both of our machines and began working on the Server and Client.|
 |10/3/15 |11:00 am |3:00 pm|3 hours | Met with Lawrence to finish working on the client and server. We got the client and server to run successfully on his laptop, but not on the Arch machines.|
 |10/4/15 |3:00 pm |4:00 pm|1 hour | Installed intelliJ onto my new OS. Downloaded the git repo and get my environment set up again.|
+|10/5/15 |4:00 pm |5:00 pm|1 hour | Had a group meeting to discuss where we are, and where we need to be by next Monday.|
