@@ -9,3 +9,4 @@
 |9/20/15 |10:00 am |12:00 pm|2 hours | Worked on creating a demo intelliJ plugin that I found on a demo website. This was just to see if I could get any programmed plugin to work.|
 |9/28/15 |4:00 pm |5:00 pm|1 hour | Had a group meeting to discuss where we need to be for the first sprint.|
 |9/30/15 |1:00 pm |3:00 pm|2 hours | Met with Lawrence and created the networking branch. We set up the project on both of our machines and began working on the Server and Client.|
+|10/4/15 |3:00 pm |4:00 pm|1 hour | Installed intelliJ onto my new OS. Downloaded the git repo and get my environment set up again.|
