@@ -10,3 +10,5 @@
 | 09/27/2015 | 02:00 PM | 05:00 PM | 3 hours   | Tested threading, input listeners, modal windows, etc within plugin |
 | 09/28/2015 | 04:20 PM | 05:00 PM | 0.7 hours | Group meeting to discuss first sprint goals                     |
 | 10/04/2015 | 03:00 PM | 05:00 PM | 2 hours   | Simulated remote user input to modify the currently open file   |
+| 10/07/2015 | 07:00 PM | 08:00 PM | 1 hour    | Figured out how to detect deletion and send deletion to remote  |
+| 10/08/2015 | 01:30 PM | 03:00 PM | 1.5 hours | Searched for different ways to stop the dummy identifier from showing up as an edit   |
