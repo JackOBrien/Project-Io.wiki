@@ -16,4 +16,4 @@
 |10/02/15| 7:00 pm | 8:30 pm|1.5  hours | Made plugin open new editor to simulate second user. Explored ways to track changes to the second editor.|
 |10/03/15| 1:00 pm | 1:45 pm|0.75 hours | Worked on simulating simultaneous edits in a more realistic fashion |
 |10/05/15| 4:00 pm | 5:00 pm|1    hours | Had a group meeting to discuss what we've accomplished, what we have yet to do, and how we'll merge it.|
-|10/06/15| 4:45 pm | 6:00 pm|1.5  hours | Cleaned up the UI code and made a new working demo of simultaneous edits in IntelliJ. |
+|10/06/15| 4:00 pm | 6:00 pm|2    hours | Cleaned up the UI code and made a new working demo of simultaneous edits in IntelliJ. |
