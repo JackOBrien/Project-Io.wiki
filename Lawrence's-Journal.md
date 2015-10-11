@@ -3,7 +3,7 @@
 
 |Date   |Start   |Stop    |Time    | Description|
 |:------|:-------|:-------|:-------|:-----------|
-|9/7/15 |9:45 am |12:30 pm|2.75 hours | Created Prospectus, Journals, and Git stuff|
+|9/07/15 |9:45 am |12:30 pm|2.75 hours | Created Prospectus, Journals, and Git stuff|
 |9/14/15 |5:00 pm |6:00 pm|1.00 hours | Discussed plugins, language, and researched into networking|
 |9/15/15 |10:00 am |11:00 am|1.00 hours | Looked into java networking for simultaneous edits|
 |9/16/15 |4:00 pm |6:00 pm|2.00 hours | Discussed feasibility and burn down with group|
@@ -11,3 +11,12 @@
 |9/19/15 |12:00 pm |3:00 pm|3.00 hours | Worked on UDP Header|
 |9/20/15 |3:00 pm |4:00 pm|1.00 hours | Worked on setting up a TCP class|
 |9/24/15 |8:00 pm |12:00 pm|4.00 hours | Creating a TCP server modular|
+|9/26/15 |10:00 am |1:00 pm|3.00 hours | Working on basic TCP Server|
+|9/28/15 |4:00 pm |6:00 pm|2.00 hours | Worked on basic TCP Client|
+|9/29/15 |10:00 am |11:00 am| 1.00 hours| Worked on communication between the two base communication parts|
+|9/30/15 |1:00 pm |6:00 pm|5.00 hours| Worked on TCP header and Setting up a multi-threaded server|
+|10/03/15 |11:00 am |3:00 pm|4.00 hours| Worked on Multi-Threaded Server|
+|10/05/15 |4:00 pm |5:30 pm|1.50 hours| Worked on TCP Client to receive communication|
+|10/06/15 |10:00 am |1:00 pm|2.50 hours| Worked on an API to connect over Server/Client|
+|10/07/15 |3:30 pm |7:00 pm|3.50 hours | Worked on new multi-threaded implementation of Server|
+|10/09/15 |4:30 pm |7:00 pm|2.5 hours | Worked on Server client data to properly convert data through the network|
