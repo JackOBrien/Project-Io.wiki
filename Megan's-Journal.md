@@ -15,3 +15,4 @@
 |10/6/15 |5:00 pm |6:30 pm|1.5 hours | Configured intelliJ to work on my new OS. Worked on the client and server. The client can now successfully send messages to the server, and the server prints the message it receives. |
 |10/7/15 |4:00 pm |7:30 pm|3.5 hours | Met with Lawrence and worked on the client side of things. We decided to start implementing sending and receiving in bytes, and putting that through a buffer.|
 |10/9/15 |5:00 pm |7:00 pm|2 hours | Had a group meeting and started discussing how we were going to merge everything together once all of our individual pieces were complete.|
+|10/11/15 |1:00 pm |3:30 pm|2.5 hours | Met with Lawrence and Jack to look over the code Mark had recently pushed. |
