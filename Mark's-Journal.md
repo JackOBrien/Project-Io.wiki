@@ -12,6 +12,6 @@
 | 10/04/2015 | 03:00 PM | 05:00 PM | 2 hours   | Simulated remote user input to modify the currently open file   |
 | 10/07/2015 | 07:00 PM | 08:00 PM | 1 hour    | Figured out how to detect deletion and send deletion to remote  |
 | 10/08/2015 | 01:30 PM | 03:00 PM | 1.5 hours | Searched for different ways to stop the dummy identifier from showing up as an edit   |
-| 10/08/2015 | 09:30 AM | 10:00 AM | 0.5 hours | Reviewed the sprint report draft that was created during the meeting that I missed yesterday |
-| 10/08/2015 | 10:00 AM | 12:00 PM | 1.5 hours | Researched Java's ObjectOutputStream/Input and tested how well it would work with sending user edits over the network - got it to send edits from client to server only |
-| 10/08/2015 | 02:00 PM | 3:30 PM  | 1.5 hours | Got Object Stream to work both ways between a server and one client only |
+| 10/11/2015 | 09:30 AM | 10:00 AM | 0.5 hours | Reviewed the sprint report draft that was created during the meeting that I missed yesterday |
+| 10/11/2015 | 10:00 AM | 12:00 PM | 1.5 hours | Researched Java's ObjectOutputStream/Input and tested how well it would work with sending user edits over the network - got it to send edits from client to server only |
+| 10/11/2015 | 02:00 PM | 3:30 PM  | 1.5 hours | Got Object Stream to work both ways between a server and one client only |
