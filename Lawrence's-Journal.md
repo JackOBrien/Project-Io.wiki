@@ -19,4 +19,5 @@
 |10/05/15 |4:00 pm |5:30 pm|1.50 hours| Worked on TCP Client to receive communication|
 |10/06/15 |10:00 am |1:00 pm|2.50 hours| Worked on an API to connect over Server/Client|
 |10/07/15 |3:30 pm |7:00 pm|3.50 hours | Worked on new multi-threaded implementation of Server|
-|10/09/15 |4:30 pm |7:00 pm|2.5 hours | Worked on Server client data to properly convert data through the network|
+|10/09/15 |4:30 pm |7:00 pm|2.50 hours | Worked on Server client data to properly convert data through the network|
+|10/11/15 |2:00 pm |4:00 pm|2.00 hours | Worked on integrating Server/Client with IntelliJ plugin|
