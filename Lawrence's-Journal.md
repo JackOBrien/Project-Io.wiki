@@ -21,3 +21,6 @@
 |10/07/15 |3:30 pm |7:00 pm|3.50 hours | Worked on new multi-threaded implementation of Server|
 |10/09/15 |4:30 pm |7:00 pm|2.50 hours | Worked on Server client data to properly convert data through the network|
 |10/11/15 |2:00 pm |4:00 pm|2.00 hours | Worked on integrating Server/Client with IntelliJ plugin|
+|10/19/15 |4:00 pm |5:00 pm|1 hour | Met with group to discuss what we need to get done for Sprint 2.|
+|10/21/15 |4:00 pm |5:00 pm|1 hour | Met with group to continue our discussion about what needs to get done for Sprint 2.|
+|10/25/15 |12:00 pm |2:00 pm|2 hours | Met with Jack and Megan to finish the feature-packets branch. We finished and push into Develop.|
