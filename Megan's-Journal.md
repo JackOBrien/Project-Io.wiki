@@ -18,3 +18,4 @@
 |10/11/15 |1:00 pm |3:30 pm|2.5 hours | Met with Lawrence and Jack to look over the code Mark had recently pushed. We also used this time to discuss what we were going to do for the demo. |
 |10/19/15 |4:00 pm |5:00 pm|1 hour | Met with group to discuss what we need to get done for Sprint 2.|
 |10/21/15 |4:00 pm |5:00 pm|1 hour | Met with group to continue our discussion about what needs to get done for Sprint 2.|
+|10/25/15 |4:00 pm |5:00 pm|1 hour | |
