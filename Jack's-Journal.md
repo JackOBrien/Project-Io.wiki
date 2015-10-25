@@ -19,3 +19,6 @@
 |10/06/15| 4:00 pm | 6:00 pm|2    hours | Cleaned up the UI code and made a new working demo of simultaneous edits in IntelliJ. |
 |10/09/15| 5:00 pm | 7:00 pm|2    hours | Had a group meeting on how we plan to combine the separate pieces we've been developing. |
 |10/11/15| 1:00 pm | 3:30 pm|2.5  hours | Met with Megan and Lawrence to prepare demo for our Sprint 1 report. |
+|10/19/15| 4:00 pm | 5:00 pm|1    hour  | Discussed what our Sprint 2 plans and goals are |
+|10/21/15| 4:00 pm | 5:00 pm|1    hour  | Continued our previous discussion and distributed the work |
+|10/25/15| 12:00 pm| 2:00 pm|2    hour  | Met with Megan and Lawrence and worked on changing our data communications to use separate domain objects |
