@@ -14,4 +14,6 @@
 | 10/08/2015 | 01:30 PM | 03:00 PM | 1.5 hours | Searched for different ways to stop the dummy identifier from showing up as an edit   |
 | 10/11/2015 | 09:30 AM | 10:00 AM | 0.5 hours | Reviewed the sprint report draft that was created during the meeting that I missed yesterday |
 | 10/11/2015 | 10:00 AM | 12:00 PM | 1.5 hours | Researched Java's ObjectOutputStream/Input and tested how well it would work with sending user edits over the network - got it to send edits from client to server only |
-| 10/11/2015 | 02:00 PM | 3:30 PM  | 1.5 hours | Got Object Stream to work both ways between a server and one client only |
+| 10/11/2015 | 02:00 PM | 03:30 PM | 1.5 hours | Got Object Stream to work both ways between a server and one client only |
+| 10/19/2015 | 04:20 PM | 05:00 PM | 0.7 hours | Group meeting to discuss goals for sprint 2 |
+| 10/21/2015 | 04:20 PM | 05:00 PM | 0.7 hours | Group meeting to discuss goals for sprint 2 |
