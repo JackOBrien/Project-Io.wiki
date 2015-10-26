@@ -19,3 +19,4 @@
 |10/19/15 |4:00 pm |5:00 pm|1 hour | Met with group to discuss what we need to get done for Sprint 2.|
 |10/21/15 |4:00 pm |5:00 pm|1 hour | Met with group to continue our discussion about what needs to get done for Sprint 2.|
 |10/25/15 |12:00 pm |2:00 pm|2 hours | Met with Lawrence and Jack to finish the feature-packets branch. We finished and push into Develop.|
+|10/26/15 |4:30 pm |6:00 pm|1.5 hours | Met with group|
