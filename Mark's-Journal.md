@@ -17,3 +17,5 @@
 | 10/11/2015 | 02:00 PM | 03:30 PM | 1.5 hours | Got Object Stream to work both ways between a server and one client only |
 | 10/19/2015 | 04:20 PM | 05:00 PM | 0.7 hours | Group meeting to discuss goals for sprint 2 |
 | 10/21/2015 | 04:20 PM | 05:00 PM | 0.7 hours | Group meeting to discuss goals for sprint 2 |
+| 10/27/2015 | 07:00 AM | 09:30 AM | 2.5 hours | Figured out why more than one client caused crashing |
+| 10/27/2015 | 07:00 PM | 09:00 PM | 2.5 hours | Got listening for all files working, not just the currently open editor |
