@@ -26,4 +26,4 @@
 |10/27/15| 3:00 pm | 5:00 pm|1    hours | Worked with Megan to implement simple logins for clients |
 |10/27/15| 8:30 pm | 9:15 pm|0.75 hours | Implemented client side user IDs |
 |10/28/15| 4:00 pm | 5:00 pm|1    hours | Worked with Megan and Mark to discuss the data communications for logins |
-|10/28/15| 2:45 pm | 3:45 pm|1    hour  | Worked to get server a list of all client user IDs and usernames |
+|10/29/15| 2:45 pm | 3:45 pm|1    hour  | Worked to get server a list of all client user IDs and usernames |
