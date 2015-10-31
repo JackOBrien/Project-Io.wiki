@@ -19,3 +19,6 @@
 | 10/21/2015 | 04:20 PM | 05:00 PM | 0.7 hours | Group meeting to discuss goals for sprint 2 |
 | 10/27/2015 | 07:00 AM | 09:30 AM | 2.5 hours | Figured out why more than one client caused crashing |
 | 10/27/2015 | 07:00 PM | 09:00 PM | 2.5 hours | Got listening for all files working, not just the currently open editor |
+| 10/28/2015 | 04:20 PM | 05:00 PM | 0.7 hours | Met with Jack and Megan to discuss logins |
+| 10/29/2015 | 10:00 AM | 11:30 AM | 1.5 hours | Got listening to multiple files working |
+| 10/30/2015 | 08:00 AM | 09:00 AM | 1 hour    | Made the server assign user IDs to clients |
