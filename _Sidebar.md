@@ -1,6 +1,6 @@
 #Journals
 
-* [Mark Knapp](https://github.com/JackOBrien/Concurrent-Editor/wiki/Mark%27s-Journal)
+* [Mark Knapp](https://docs.google.com/spreadsheets/d/1KpgOaMzTqtMhOa8ADEcN2spkeLfUyaXMhJ7uhccf8VY/pubhtml)
 
 * [Megan Maher](https://github.com/JackOBrien/Concurrent-Editor/wiki/Megan%27s-Journal)
 
