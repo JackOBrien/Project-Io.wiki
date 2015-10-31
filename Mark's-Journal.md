@@ -1,3 +1,6 @@
+# Moved Journal [HERE](https://docs.google.com/spreadsheets/d/1KpgOaMzTqtMhOa8ADEcN2spkeLfUyaXMhJ7uhccf8VY/pubhtml)
+
+
 | Date       | Start    | Stop     | Time      | Description                                                     |
 | ---------- | -------  | -------  | -------   | -------------------------------                                 |
 | 09/07/2015 | 09:45 AM | 11:40 AM | 2 hours   | Created Prospectus and Journals                                 |
