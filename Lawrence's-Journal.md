@@ -24,3 +24,8 @@
 |10/19/15 |4:00 pm |5:00 pm|1 hour | Met with group to discuss what we need to get done for Sprint 2.|
 |10/21/15 |4:00 pm |5:00 pm|1 hour | Met with group to continue our discussion about what needs to get done for Sprint 2.|
 |10/25/15 |12:00 pm |2:00 pm|2 hours | Met with Jack and Megan to finish the feature-packets branch. We finished and push into Develop.|
+|10/26/15 |4:30 pm |5:00 pm|0.5 hours | Met with group to discuss what we need to get done before the end of Sprint 2. We also discussed what we want to demo next Monday.|
+|10/29/15 |6:00 pm |7:00 pm|1.00 hours | Worked on getting fileTransfer fleshed out|
+|10/31/15 |2:00 pm |4:00 pm|2.00 hours | Worked on getting fileTransfer zipping and unzipping|
+|10/31/15 |7:00 pm |8:00 pm|1.00 hours | Tried to recover lost data on desktop|
+|11/01/15 |12:00 pm |4:00 pm|4.00 hours | Met with group to work on project|
