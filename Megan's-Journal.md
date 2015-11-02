@@ -20,5 +20,6 @@
 |10/21/15 |4:00 pm |5:00 pm|1 hour | Met with group to continue our discussion about what needs to get done for Sprint 2.|
 |10/25/15 |12:00 pm |2:00 pm|2 hours | Met with Lawrence and Jack to finish the feature-packets branch. We finished and push into Develop.|
 |10/26/15 |4:30 pm |5:00 pm|0.5 hours | Met with group to discuss what we need to get done before the end of Sprint 2. We also discussed what we want to demo next Monday.|
-|10/27/15 |3:00 pm |:00 pm|0.5 hours | |
-|11/1/15 |12:00 pm |:00 pm| hours | |
+|10/27/15 |3:00 pm |:00 pm|0.5 hours | Worked with Jack to implement the client side user IDs|
+|10/28/15 |4:00 pm |5:00 pm| 1 hour | Worked with Jack and Mark to discuss logins and the communication that must be done.|
+|11/1/15 |12:00 pm |5:00 pm| 5 hours | Worked with the group on getting logins working completely. We also worked on what exactly we were going to demo, and finished the Sprint 2 write-up.|
