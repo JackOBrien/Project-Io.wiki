@@ -27,3 +27,5 @@
 |10/27/15| 8:30 pm | 9:15 pm|0.75 hours | Implemented client side user IDs |
 |10/28/15| 4:00 pm | 5:00 pm|1    hours | Worked with Megan and Mark to discuss the data communications for logins |
 |10/29/15| 2:45 pm | 3:45 pm|1    hour  | Worked to get server a list of all client user IDs and usernames |
+|11/01/15|12:00 pm | 5:00 pm|5    hours | Worked with team to finish logins, create a list of users, and transfer projects. Also worked on the Sprint 2 report. |
+|11/02/15| 3:00 pm | 4:15 pm|1.25 hours | Prepared Sprint 2 demo with Megan |
