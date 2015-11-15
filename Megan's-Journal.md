@@ -23,4 +23,5 @@
 |10/27/15 |3:00 pm |:00 pm|0.5 hours | Worked with Jack to implement the client side user IDs|
 |10/28/15 |4:00 pm |5:00 pm| 1 hour | Worked with Jack and Mark to discuss logins and the communication that must be done.|
 |11/1/15 |12:00 pm |5:00 pm| 5 hours | Worked with the group on getting logins working completely. We also worked on what exactly we were going to demo, and finished the Sprint 2 write-up.|
+|11/2/15 |3:00 pm |4:15 pm| 1.25 hours | Met with Jack to prepare the demo before class.|
 |11/9/15 |4:00 pm |5:30 pm| 1.5 hours | Met with the team to discuss our goals for Sprint 3.|
