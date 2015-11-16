@@ -25,3 +25,4 @@
 |11/1/15 |12:00 pm |5:00 pm| 5 hours | Worked with the group on getting logins working completely. We also worked on what exactly we were going to demo, and finished the Sprint 2 write-up.|
 |11/2/15 |3:00 pm |4:15 pm| 1.25 hours | Met with Jack to prepare the demo before class.|
 |11/9/15 |4:00 pm |5:30 pm| 1.5 hours | Met with the team to discuss our goals for Sprint 3.|
+|11/15/15 |6:00 pm |8:30 pm| 2.5 hours | Met with Jack to work on implementing cursors.|
