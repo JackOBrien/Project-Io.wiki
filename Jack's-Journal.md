@@ -29,4 +29,5 @@
 |10/29/15| 2:45 pm | 3:45 pm|1    hour  | Worked to get server a list of all client user IDs and usernames |
 |11/01/15|12:00 pm | 5:00 pm|5    hours | Worked with team to finish logins, create a list of users, and transfer projects. Also worked on the Sprint 2 report. |
 |11/02/15| 3:00 pm | 4:15 pm|1.25 hours | Prepared Sprint 2 demo with Megan |
-|11/9/15 | 4:00 pm | 5:30 pm| 1.5 hours | Met with the team to discuss our goals for Sprint 3.|
+|11/09/15| 4:00 pm | 5:30 pm| 1.5 hours | Met with the team to discuss our goals for Sprint 3.|
+|11/15/15| 6:00 pm | 8:30 pm| 2.5 hours | Met with Megan to work on the multiple cursors feature.|
