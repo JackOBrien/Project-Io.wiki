@@ -32,4 +32,4 @@
 |11/09/15| 4:00 pm | 5:30 pm| 1.5 hours | Met with the team to discuss our goals for Sprint 3.|
 |11/15/15| 6:00 pm | 8:30 pm| 2.5 hours | Met with Megan to work on the multiple cursors feature.|
 |11/25/15|11:00 am | 2:00 pm| 3   hours | Researched solutions to the multiple cursors feature.|
-|11/27/15| 4:00 pm | 6:30 pm| 2.5 hours | Researched solutions to the multiple cursors feature.|
+|11/27/15| 4:00 pm | 7:00 pm| 3   hours | Researched solutions to the multiple cursors feature.|
