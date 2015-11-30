@@ -33,3 +33,5 @@
 |11/15/15| 6:00 pm | 8:30 pm| 2.5 hours | Met with Megan to work on the multiple cursors feature.|
 |11/25/15|11:00 am | 2:00 pm| 3   hours | Researched solutions to the multiple cursors feature.|
 |11/27/15| 4:00 pm | 7:00 pm| 3   hours | Researched solutions to the multiple cursors feature.|
+|11/29/15|12:00 pm | 5:00 pm| 5   hours | Worked with Megan and Lawrence to finish cursors feature and prepare demo. |
+|11/29/15|10:00 pm |11:00 pm| 1   hours | Worked on the layout of the Chat UI. Merged it to the develop branch. |
