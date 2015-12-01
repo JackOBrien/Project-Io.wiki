@@ -29,3 +29,5 @@
 * [Sprint Report 1] (https://docs.google.com/document/d/1WrgnWjZchle1PWS1cYQsT2MJSHuZtAwHi49lMAZ6L3Q/pub)
 
 * [Sprint Report 2] (https://docs.google.com/document/d/1mMGUFkesQ183nioXwmvJLxMcfCGNjzkYClIaqYHc6BY/pub)
+
+* [Sprint Report 3] (https://docs.google.com/document/d/1-Var09thzaquNI6wMSXQktAflxocJkOSOOboWOXcfUc/pub)
