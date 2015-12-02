@@ -29,3 +29,8 @@
 |10/31/15 |2:00 pm |4:00 pm|2.00 hours | Worked on getting fileTransfer zipping and unzipping|
 |10/31/15 |7:00 pm |8:00 pm|1.00 hours | Tried to recover lost data on desktop|
 |11/01/15 |12:00 pm |4:00 pm|4.00 hours | Met with group to work on project|
+|11/02/15 |3:00 pm |4:15 pm|1.25 hours | Met with Jack and Megan to prepare the demo before class.|
+|11/09/15 |4:00 pm |5:30 pm|1.5 hours | Met with the team to discuss our goals for Sprint 3.|
+|11/11/15 |4:00 pm |6:30 pm|2.5 hours | Met with team to discuss the final decisions for Sprint 3.|
+|11/15/15 |6:00 pm |8:30 pm|2.5 hours | Met with Jack to work on implementing cursors.|
+|11/29/15 |12:00 pm | 5:00 pm| 5 hours | Met with Jack and Megan to finish out some bugs|
