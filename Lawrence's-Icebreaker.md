@@ -22,5 +22,4 @@ I like playing video games, refurbishing old game systems, working on linux, and
 **Contact Information**  
 I will respond best through email and phone, I rarely rarely get on Facebook, not worth even trying there.  
 
-**School Email:** oboylel@mail.gvsu.edu  
-**Gmail:** oboylelii@gmail.com  
+**School Email:** oboylel@mail.gvsu.edu 
