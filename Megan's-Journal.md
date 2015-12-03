@@ -26,3 +26,7 @@
 |11/2/15 |3:00 pm |4:15 pm| 1.25 hours | Met with Jack to prepare the demo before class.|
 |11/9/15 |4:00 pm |5:30 pm| 1.5 hours | Met with the team to discuss our goals for Sprint 3.|
 |11/15/15 |6:00 pm |8:30 pm| 2.5 hours | Met with Jack to work on implementing cursors.|
+|11/29/15 |12:00 pm |5:00 pm| 5 hours | Met with Jack and Lawrence to continue working on cursors. We ran into some issues, but managed to get cursors almost working perfectly.|
+|11/30/15 |4:00 pm |4:30 pm| 0.5 hours | Met before class to go over the demo before presenting it. We also discovered some sort of bug within our program.|
+|12/01/15 |3:30 pm |9:00 pm| 5.5 hours | Met with Jack to try fixing cursors, and realized it was a user error when opening the same file. The bug was the file was just writing to itself.|
+|12/02/15 |4:00 pm |4:30 pm| 0.5 hours | Met before class to go over the demo before presenting it.|
