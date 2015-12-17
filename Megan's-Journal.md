@@ -28,7 +28,7 @@
 |11/15/15 |6:00 pm |8:30 pm| 2.5 hours | Met with Jack to work on implementing cursors.|
 |11/29/15 |12:00 pm |5:00 pm| 5 hours | Met with Jack and Lawrence to continue working on cursors. We ran into some issues, but managed to get cursors almost working perfectly.|
 |11/30/15 |4:00 pm |4:30 pm| 0.5 hours | Met before class to go over the demo before presenting it. We also discovered some sort of bug within our program.|
-|12/01/15 |3:30 pm |9:00 pm| 5.5 hours | Met with Jack to try fixing cursors, and realized it was a user error when opening the same file. The bug was the file was just writing to itself.|
+|12/01/15 |3:30 pm |9:00 pm| 5.5 hours | Met with Jack to try fixing cursors, and realized it was a user error when opening the same file. The bug was that the file was just writing to itself.|
 |12/02/15 |4:00 pm |4:30 pm| 0.5 hours | Met before class to go over the demo before presenting it.|
 |12/14/15 |2:00 pm |9:00 pm| 7 hours | Met before class to go over the demo before presenting it.|
 |12/15/15 |10:00 am |11:00 am| 1 hour | Met with Jack and Lawrence to work on the presentation slides and talk about the final report and what we needed to get done before Wednesday.|
