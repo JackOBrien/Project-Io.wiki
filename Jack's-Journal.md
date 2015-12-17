@@ -35,3 +35,11 @@
 |11/27/15| 4:00 pm | 7:00 pm| 3   hours | Researched solutions to the multiple cursors feature.|
 |11/29/15|12:00 pm | 5:00 pm| 5   hours | Worked with Megan and Lawrence to finish cursors feature and prepare demo. |
 |11/29/15|10:00 pm |11:00 pm| 1   hours | Worked on the layout of the Chat UI. Merged it to the develop branch. |
+|11/30/15 |4:00 pm |4:30 pm| 0.5 hours | Met before class to go over the demo before presenting it. We also discovered some sort of bug within our program.|
+|12/01/15 |3:30 pm |9:00 pm| 5.5 hours | Met with Jack to try fixing cursors, and realized it was a user error when opening the same file. The bug was that the file was just writing to itself.|
+|12/02/15 |4:00 pm |4:30 pm| 0.5 hours | Met before class to go over the demo before presenting it.|
+|12/09/15 |5:30 pm |8:00 pm| 2.5 hours | Added new cursor functionality like different colors for different users. |
+|12/14/15 |2:00 pm |9:00 pm| 7 hours | Met with Megan to work on the report and get a working demo between out computers.|
+|12/15/15 |10:00 am |11:00 am| 1 hour | Met with Megan and Lawrence to work on the presentation slides and talk about the final report and what we needed to get done before Wednesday.|
+|12/15/15 |11:00 am |8:00 pm| 9 hours | Met with Megan to finish up the cursors and follow user features. We also worked on the final report and finished it.|
+|12/16/15 |12:30 pm |4:00 pm| 3.5 hours | Met with Jack to go over the demo and test it on the EOS machines. We ran into some issues, but then Mark was able to resolve them.|
