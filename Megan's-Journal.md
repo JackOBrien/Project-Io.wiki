@@ -30,7 +30,7 @@
 |11/30/15 |4:00 pm |4:30 pm| 0.5 hours | Met before class to go over the demo before presenting it. We also discovered some sort of bug within our program.|
 |12/01/15 |3:30 pm |9:00 pm| 5.5 hours | Met with Jack to try fixing cursors, and realized it was a user error when opening the same file. The bug was that the file was just writing to itself.|
 |12/02/15 |4:00 pm |4:30 pm| 0.5 hours | Met before class to go over the demo before presenting it.|
-|12/14/15 |2:00 pm |9:00 pm| 7 hours | Met before class to go over the demo before presenting it.|
+|12/14/15 |2:00 pm |9:00 pm| 7 hours | Met with Jack to begin work on the final report, and tried getting a demo working between two laptops.|
 |12/15/15 |10:00 am |11:00 am| 1 hour | Met with Jack and Lawrence to work on the presentation slides and talk about the final report and what we needed to get done before Wednesday.|
 |12/15/15 |11:00 am |8:00 pm| 9 hours | Met with Jack to finish up the cursors and follow user features. We also worked on the final report and finished it.|
 |12/16/15 |12:30 pm |4:00 pm| 3.5 hours | Met with Jack to go over the demo and test it on the EOS machines. We ran into some issues, but then Mark was able to resolve them.|
